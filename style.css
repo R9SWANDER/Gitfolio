@@ -1,0 +1,44 @@
+
+
+
+body {
+    background-color: tan;
+}
+
+.row {
+    display: flex;
+    gap: 20px;                  
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}    
+
+.container {
+    display: flex;
+    align-items: flex-start;   
+    gap: 30px;                 
+    max-width: none;         
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.image-container img {
+    width: 220px;              
+    height: auto;
+    border-radius: 8px;        
+    display: block;
+}
+
+.text-content {
+    flex: 1;
+}
+
+h1 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
